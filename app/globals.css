@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #0d9488;
+  --color-primary-dark: #0f766e;
+  --color-secondary: #f59e0b;
+  --color-dark: #0f172a;
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-muted: #64748b;
+  --font-sans: var(--font-poppins);
+}
+
+:root {
+  --page-bg: #f8fafc;
+  --page-text: #0f172a;
+}
+
+.dark {
+  --page-bg: #0f172a;
+  --page-text: #f1f5f9;
+}
+
+body {
+  background: var(--page-bg);
+  color: var(--page-text);
+  overflow-x: hidden;
+  transition: background-color 0.3s, color 0.3s;
+}
